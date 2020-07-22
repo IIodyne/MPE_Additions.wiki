@@ -6,14 +6,14 @@
 
 The following mods are fully supported (but may see further support):
 
-    Final Frontier - Thanks to @hemeac
+ [Final Frontier](https://forum.kerbalspaceprogram.com/index.php?/topic/61065-1100-final-frontier-kerbal-individual-merits-1100-3485/) - Thanks to [@hemeac](https://forum.kerbalspaceprogram.com/index.php?/profile/59783-hemeac/)
 
 ***
 
 The following mods are partially supported:
-  
-  [Principia](https://forum.kerbalspaceprogram.com/index.php?/topic/162200-wip181-191-principia%E2%80%94version-gallai-released-2020-07-20%E2%80%94n-body-and-extended-body-gravitation-axial-tilt/)  
-  Kerbalism
+
+ [Principia](https://forum.kerbalspaceprogram.com/index.php?/topic/162200-wip181-191-principia%E2%80%94version-gallai-released-2020-07-20%E2%80%94n-body-and-extended-body-gravitation-axial-tilt/)  
+ [Kerbalism](https://forum.kerbalspaceprogram.com/index.php?/topic/190382-15-19-kerbalism-39/)
 
 
 
@@ -21,14 +21,14 @@ The following mods are partially supported:
 
 The following mods are planned to be supported:
 
-    SVE
-    AVP
-    Spectra
-    Rational Resources
+ ~~SVE~~  
+ [Astronomer's Visual Pack](https://forum.kerbalspaceprogram.com/index.php?/topic/160878-ksp-110-astronomers-visual-pack-beyond-v405-july-19th-2020/)  
+ [Spectra](https://forum.kerbalspaceprogram.com/index.php?/topic/159443-110-spectra-visual-compilation-140-jewel-ckan-force-1819-2nd-july-2020/)  
+ [Rational Resources](https://forum.kerbalspaceprogram.com/index.php?/topic/184875-rational-resources-v170-july-03-2020/)
 
 
 ***
 
 The following mods may come to be supported:
 
-    The Gold Standard
+ .
